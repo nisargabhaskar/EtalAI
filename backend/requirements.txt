@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic==2.8.2
+pydantic-settings==2.4.0
+sqlalchemy==2.0.34
+psycopg[binary]==3.2.2
+pgvector==0.3.4
+pypdf==4.3.1
+langchain-core==0.2.38
+langchain-community==0.2.16
+langchain-text-splitters==0.2.4
