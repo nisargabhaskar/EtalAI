@@ -90,7 +90,8 @@ async function ingestInBackground({ documentId, filePath }) {
     await pool.query(`DELETE FROM chunks WHERE document_id = $1`, [documentId]);
 
     const buffer = fs.readFileSync(filePath);
-    const pages = await extractPdfPages(buffer);
+    const uint8Array = new Uint8Array(buffer);
+    const pages = await extractPdfPages(uint8Array);
     if (!pages.length) throw new Error("No extractable text found in PDF. (Scanned PDF/OCR not supported yet.)");
 
     const chunkRows = [];

@@ -13,18 +13,3 @@ services:
 
 volumes:
   postgres_data:
-services:
-  postgres:
-    image: pgvector/pgvector:pg16
-    container_name: etalai-postgres
-    environment:
-      POSTGRES_USER: etalai
-      POSTGRES_PASSWORD: etalai
-      POSTGRES_DB: etalai
-    ports:
-      - "5432:5432"
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-
-volumes:
-  postgres_data:
